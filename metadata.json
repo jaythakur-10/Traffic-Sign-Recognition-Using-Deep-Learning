@@ -1,0 +1,6 @@
+{
+  "name": "SignSense AI",
+  "description": "A state-of-the-art traffic sign recognition platform powered by deep learning. Upload images to identify signs instantly and explore our documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
